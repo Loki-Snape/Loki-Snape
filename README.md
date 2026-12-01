@@ -20,7 +20,7 @@
 
 ## 🚀 About Me
 
-- 💻 **Full-Stack PERN Developer**: Computer Science undergraduate at **VIT Bhopal** (8.96 CGPA) specializing in **PostgreSQL, Express.js, React.js, and Node.js**.
+- 💻 **Full-Stack PERN Developer**: Computer Science undergraduate at **VIT Bhopal** (8.99 CGPA) specializing in **PostgreSQL, Express.js, React.js, and Node.js**.
 - ⚡ **Real-Time Web Systems**: Building low-latency apps using **Socket.io live synchronization** and server-authoritative backends.
 - 🕹️ **Node.js & Canvas Game Dev**: Creating web-based games, custom HTML5 canvas engines, and multiplayer game loops.
 - 🛡️ **Backend & Databases**: Writing **ACID-compliant transactions**, row-level locking, and background cron processing.
